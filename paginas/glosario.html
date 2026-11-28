@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Glosario sencillo de amenazas digitales y herramientas de protección, con ejemplos y consejos prácticos.">
+  <title>Glosario | CIBERSEGURIDAD BÁSICA</title>
+  <link rel="stylesheet" href="../css/estilos.css?v=cards-hover">
+  <script src="../js/busqueda.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/proyecto-ciberseguridad/">CIBERSEGURIDAD BÁSICA</a>
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <a href="/proyecto-ciberseguridad/">Inicio</a>
+        <a href="../paginas/intro.html">Introducción</a>
+        <a href="../paginas/glosario.html" aria-current="page">Glosario</a>
+        <a href="../paginas/detectar.html">Reconocer amenazas</a>
+        <a href="../paginas/practicas.html">Buenas prácticas</a>
+        <a class="nav-cta" href="../paginas/test.html">Test</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="learning-nav" aria-label="Ruta de aprendizaje">
+      <h2>Ruta de aprendizaje</h2>
+      <nav>
+        <a href="/proyecto-ciberseguridad/">Inicio</a>
+        <a href="../paginas/intro.html">Introducción: empezar desde cero</a>
+        <a href="../paginas/glosario.html" aria-current="page">Glosario de conceptos</a>
+        <a href="../paginas/detectar.html">Reconocer engaños</a>
+        <a href="../paginas/practicas.html">Hábitos de protección</a>
+        <a href="../paginas/test.html">Test de situaciones</a>
+      </nav>
+    </aside>
+
+    <main id="contenido">
+      <section class="hero">
+        <p class="eyebrow">Consulta rápida</p>
+        <h1>Glosario de ciberseguridad</h1>
+        <p>Conceptos explicados con palabras sencillas, ejemplos y recomendaciones. Al abrir un enlace, el concepto se destaca sin ocultar los demás.</p>
+      </section>
+
+      <div class="search-bar">
+        <label class="visually-hidden" for="buscar-glosario">Buscar en los conceptos del glosario</label>
+        <div class="search-field">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="buscar-glosario" type="search" placeholder="Buscar..." autocomplete="off" data-live-search data-search-items=".glossary-card" data-search-status="estado-busqueda-glosario">
+        </div>
+        <p class="search-status" id="estado-busqueda-glosario" role="status" aria-live="polite" hidden></p>
+      </div>
+
+      <h2 class="glossary-group" id="amenazas">Amenazas y engaños</h2>
+      <div class="glossary-grid">
+        <article class="glossary-card" id="phishing">
+          <span class="term-type">Amenaza</span>
+          <h3>Phishing</h3>
+          <p><strong>En simple:</strong> un mensaje falso que imita a una empresa o persona para conseguir información, dinero o acceso a una cuenta.</p>
+          <p><strong>Ejemplo:</strong> un correo que afirma que tu cuenta bancaria se bloqueará si no confirmas tus datos.</p>
+          <p><strong>Señal y cuidado:</strong> urgencia, remitente extraño o petición de claves. No abras su enlace; consulta desde la aplicación o sitio oficial.</p>
+        </article>
+        <article class="glossary-card" id="smishing">
+          <span class="term-type">Amenaza</span>
+          <h3>Smishing</h3>
+          <p><strong>En simple:</strong> phishing que llega por SMS o mensaje de texto.</p>
+          <p><strong>Ejemplo:</strong> un aviso de entrega pide pagar una tarifa desde un enlace inesperado.</p>
+          <p><strong>Señal y cuidado:</strong> no sigas enlaces ni entregues datos desde mensajes no solicitados; verifica el envío en el canal oficial de la empresa.</p>
+        </article>
+        <article class="glossary-card" id="vishing">
+          <span class="term-type">Amenaza</span>
+          <h3>Vishing</h3>
+          <p><strong>En simple:</strong> intento de engaño mediante una llamada telefónica.</p>
+          <p><strong>Ejemplo:</strong> alguien dice ser del banco y solicita un código para “anular” una operación.</p>
+          <p><strong>Señal y cuidado:</strong> corta y llama tú al número que aparece en la tarjeta o en el sitio oficial. Nunca compartas claves ni códigos.</p>
+        </article>
+        <article class="glossary-card" id="malware">
+          <span class="term-type">Amenaza</span>
+          <h3>Malware</h3>
+          <p><strong>En simple:</strong> nombre general para programas diseñados para dañar, espiar o acceder sin permiso a un dispositivo.</p>
+          <p><strong>Ejemplo:</strong> una aplicación descargada desde una página desconocida que muestra publicidad invasiva o pide permisos extraños.</p>
+          <p><strong>Señal y cuidado:</strong> instala aplicaciones desde tiendas oficiales, revisa sus permisos y mantén el dispositivo actualizado.</p>
+        </article>
+        <article class="glossary-card" id="ransomware">
+          <span class="term-type">Amenaza</span>
+          <h3>Ransomware</h3>
+          <p><strong>En simple:</strong> malware que puede bloquear o cifrar archivos y exigir dinero a cambio de recuperarlos.</p>
+          <p><strong>Ejemplo:</strong> un computador muestra un aviso de rescate y ya no permite abrir documentos.</p>
+          <p><strong>Señal y cuidado:</strong> conserva copias de seguridad separadas y actualizadas. Si ocurre, desconecta el equipo de la red y pide ayuda técnica; pagar no garantiza recuperar los archivos.</p>
+        </article>
+        <article class="glossary-card" id="spyware">
+          <span class="term-type">Amenaza</span>
+          <h3>Spyware</h3>
+          <p><strong>En simple:</strong> software que recopila información sobre el uso de un dispositivo sin que la persona lo espere o lo autorice.</p>
+          <p><strong>Ejemplo:</strong> una aplicación sospechosa que solicita acceso al micrófono o ubicación sin necesitarlo.</p>
+          <p><strong>Señal y cuidado:</strong> revisa permisos, elimina aplicaciones que no reconoces y analiza el equipo con herramientas de seguridad confiables.</p>
+        </article>
+        <article class="glossary-card" id="virus">
+          <span class="term-type">Amenaza</span>
+          <h3>Virus informático</h3>
+          <p><strong>En simple:</strong> tipo de malware que se copia y puede propagarse al ejecutarse o compartirse un archivo infectado.</p>
+          <p><strong>Ejemplo:</strong> un archivo adjunto malicioso que se reenvía desde un dispositivo comprometido.</p>
+          <p><strong>Señal y cuidado:</strong> no abras adjuntos inesperados y utiliza protección actualizada. “Virus” es solo una clase de malware, no el nombre de todas las amenazas.</p>
+        </article>
+        <article class="glossary-card" id="troyano">
+          <span class="term-type">Amenaza</span>
+          <h3>Troyano</h3>
+          <p><strong>En simple:</strong> programa dañino que se presenta como si fuera legítimo o útil.</p>
+          <p><strong>Ejemplo:</strong> una supuesta versión gratuita de una aplicación conocida descargada desde un enlace no oficial.</p>
+          <p><strong>Señal y cuidado:</strong> descarga desde la tienda o web oficial y evita archivos enviados por desconocidos.</p>
+        </article>
+        <article class="glossary-card" id="ingenieria-social">
+          <span class="term-type">Engaño</span>
+          <h3>Ingeniería social</h3>
+          <p><strong>En simple:</strong> uso de presión, confianza o miedo para convencer a alguien de entregar información o hacer algo.</p>
+          <p><strong>Ejemplo:</strong> una persona que se hace pasar por soporte técnico y pide acceso remoto al equipo.</p>
+          <p><strong>Señal y cuidado:</strong> detente y confirma la solicitud con la organización o persona usando un canal que ya conozcas.</p>
+        </article>
+        <article class="glossary-card" id="suplantacion">
+          <span class="term-type">Engaño</span>
+          <h3>Suplantación de identidad</h3>
+          <p><strong>En simple:</strong> alguien se hace pasar por otra persona o institución para obtener dinero, datos o confianza.</p>
+          <p><strong>Ejemplo:</strong> una cuenta duplicada de un familiar solicita una transferencia urgente.</p>
+          <p><strong>Señal y cuidado:</strong> confirma por llamada u otro canal conocido antes de enviar dinero o información.</p>
+        </article>
+        <article class="glossary-card" id="qr-fraudulento">
+          <span class="term-type">Engaño</span>
+          <h3>Código QR fraudulento</h3>
+          <p><strong>En simple:</strong> un código que dirige a una página falsa o inicia una acción no esperada.</p>
+          <p><strong>Ejemplo:</strong> un adhesivo sobrepuesto a un QR de pago en un lugar público.</p>
+          <p><strong>Señal y cuidado:</strong> antes de continuar, revisa la dirección que aparece y confirma el destinatario y monto dentro de la aplicación.</p>
+        </article>
+        <article class="glossary-card" id="robo-cuenta">
+          <span class="term-type">Riesgo</span>
+          <h3>Robo de cuentas</h3>
+          <p><strong>En simple:</strong> otra persona consigue entrar a una cuenta digital sin permiso.</p>
+          <p><strong>Ejemplo:</strong> alguien usa una contraseña filtrada para iniciar sesión en más de un servicio.</p>
+          <p><strong>Señal y cuidado:</strong> alertas de acceso desconocido o cambios que no hiciste. Recupera la cuenta desde el sitio oficial y cambia contraseñas reutilizadas.</p>
+        </article>
+      </div>
+
+      <h2 class="glossary-group" id="proteccion">Herramientas y medidas de protección</h2>
+      <div class="glossary-grid">
+        <article class="glossary-card protection" id="antivirus">
+          <span class="term-type">Protección</span>
+          <h3>Antivirus</h3>
+          <p><strong>En simple:</strong> herramienta que ayuda a detectar, bloquear o eliminar algunos programas dañinos.</p>
+          <p><strong>Ejemplo:</strong> una alerta al intentar abrir un archivo identificado como peligroso.</p>
+          <p><strong>Uso responsable:</strong> mantén activada la protección confiable que ofrece tu dispositivo. No garantiza protección absoluta ni reemplaza los buenos hábitos.</p>
+        </article>
+        <article class="glossary-card protection" id="firewall">
+          <span class="term-type">Protección</span>
+          <h3>Cortafuegos o firewall</h3>
+          <p><strong>En simple:</strong> función que controla parte de las conexiones que entran y salen de un dispositivo o red.</p>
+          <p><strong>Ejemplo:</strong> el sistema pregunta si una aplicación puede comunicarse a través de la red.</p>
+          <p><strong>Uso responsable:</strong> deja activa la configuración recomendada, especialmente en redes públicas.</p>
+        </article>
+        <article class="glossary-card protection" id="dos-pasos">
+          <span class="term-type">Protección</span>
+          <h3>Autenticación en dos pasos</h3>
+          <p><strong>En simple:</strong> además de la contraseña, se pide una segunda comprobación para iniciar sesión.</p>
+          <p><strong>Ejemplo:</strong> aprobar el acceso desde una aplicación de autenticación.</p>
+          <p><strong>Uso responsable:</strong> actívala en correo, redes sociales y servicios financieros. No compartas códigos de verificación.</p>
+        </article>
+        <article class="glossary-card protection" id="contrasenas">
+          <span class="term-type">Protección</span>
+          <h3>Contraseñas seguras</h3>
+          <p><strong>En simple:</strong> claves largas y únicas que son difíciles de adivinar.</p>
+          <p><strong>Ejemplo:</strong> una frase larga que no esté vinculada a datos públicos sobre ti.</p>
+          <p><strong>Uso responsable:</strong> evita reutilizarlas y considera un gestor de contraseñas confiable.</p>
+        </article>
+        <article class="glossary-card protection" id="copias-seguridad">
+          <span class="term-type">Protección</span>
+          <h3>Copias de seguridad</h3>
+          <p><strong>En simple:</strong> copias adicionales de tus archivos para recuperarlos si se pierden o dañan.</p>
+          <p><strong>Ejemplo:</strong> respaldar fotos importantes en un medio separado o servicio confiable.</p>
+          <p><strong>Uso responsable:</strong> hazlas con regularidad y verifica que puedas recuperar tus archivos.</p>
+        </article>
+        <article class="glossary-card protection" id="privacidad">
+          <span class="term-type">Protección</span>
+          <h3>Privacidad digital</h3>
+          <p><strong>En simple:</strong> control sobre qué información personal compartes y quién puede verla o usarla.</p>
+          <p><strong>Ejemplo:</strong> limitar quién puede ver tus publicaciones o ubicación en una red social.</p>
+          <p><strong>Uso responsable:</strong> revisa periódicamente la configuración de privacidad y comparte solo lo necesario.</p>
+        </article>
+      </div>
+
+    </main>
+  </div>
+
+  <footer class="site-footer">Isaac Cid - Ignacio Núñez - Francesca Vidal · CIBERSEGURIDAD BÁSICA</footer>
+</body>
+</html>

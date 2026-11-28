@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ejemplos educativos para reconocer correos, mensajes, llamadas y páginas fraudulentas.">
+  <title>Reconocer amenazas | CIBERSEGURIDAD BÁSICA</title>
+  <link rel="stylesheet" href="../css/estilos.css?v=cards-hover">
+  <script src="../js/busqueda.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/proyecto-ciberseguridad/">CIBERSEGURIDAD BÁSICA</a>
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <a href="/proyecto-ciberseguridad/">Inicio</a>
+        <a href="../paginas/intro.html">Introducción</a>
+        <a href="../paginas/glosario.html">Glosario</a>
+        <a href="../paginas/detectar.html" aria-current="page">Reconocer amenazas</a>
+        <a href="../paginas/practicas.html">Buenas prácticas</a>
+        <a class="nav-cta" href="../paginas/test.html">Test</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="learning-nav" aria-label="Ruta de aprendizaje">
+      <h2>Ruta de aprendizaje</h2>
+      <nav>
+        <a href="/proyecto-ciberseguridad/">Inicio</a>
+        <a href="../paginas/intro.html">Introducción: empezar desde cero</a>
+        <a href="../paginas/glosario.html">Glosario de conceptos</a>
+        <a href="../paginas/detectar.html" aria-current="page">Reconocer engaños</a>
+        <a href="../paginas/practicas.html">Hábitos de protección</a>
+        <a href="../paginas/test.html">Test de situaciones</a>
+      </nav>
+    </aside>
+
+    <main id="contenido">
+      <section class="hero">
+        <p class="eyebrow">02 · Identifica</p>
+        <h1>Cómo reconocer amenazas y estafas</h1>
+        <p>Un mensaje convincente también puede ser falso. Tómate un momento para revisar quién contacta, qué pide y si puedes confirmarlo por otra vía.</p>
+      </section>
+
+      <div class="search-bar">
+        <label class="visually-hidden" for="buscar-ejemplos">Buscar en los ejemplos</label>
+        <div class="search-field">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="buscar-ejemplos" type="search" placeholder="Buscar..." autocomplete="off" data-live-search data-search-items=".scenario" data-search-status="estado-busqueda-ejemplos">
+        </div>
+        <p class="search-status" id="estado-busqueda-ejemplos" role="status" aria-live="polite" hidden></p>
+      </div>
+
+      <div class="scenario-grid">
+        <article class="scenario" id="correo-falso">
+          <span class="demo-label">Correo ficticio</span>
+          <h2>Un aviso urgente del banco</h2>
+          <div class="demo-message">
+            <p><strong>De:</strong> seguridad@banco-ejemplo.invalid</p>
+            <p><strong>Asunto:</strong> Tu cuenta se cerrará hoy</p>
+            <p>Confirma tu contraseña para evitar el bloqueo.</p>
+          </div>
+          <p><strong>Alertas:</strong> urgencia, dirección desconocida y petición de contraseña.</p>
+          <p><strong>Qué hacer:</strong> no respondas ni abras el enlace. Entra por la aplicación o dirección oficial que ya conoces.</p>
+        </article>
+
+        <article class="scenario" id="whatsapp-falso">
+          <span class="demo-label">Mensaje ficticio</span>
+          <h2>Un familiar desde otro número</h2>
+          <div class="demo-message">
+            <p>“Hola, perdí mi teléfono. Necesito que me transfieras dinero ahora y no me llames”.</p>
+          </div>
+          <p><strong>Alertas:</strong> petición urgente de dinero, número nuevo y excusa para evitar una llamada.</p>
+          <p><strong>Qué hacer:</strong> contacta a la persona por el número que ya tenías o una vía distinta antes de transferir.</p>
+        </article>
+
+        <article class="scenario" id="sms-falso">
+          <span class="demo-label">SMS ficticio</span>
+          <h2>Un cobro por un paquete</h2>
+          <div class="demo-message">
+            <p>“Tu envío está retenido. Paga una pequeña tarifa hoy para recibirlo”.</p>
+          </div>
+          <p><strong>Alertas:</strong> no esperas ese aviso, pide un pago y presiona para actuar rápido.</p>
+          <p><strong>Qué hacer:</strong> busca el envío desde el sitio oficial de la empresa; no uses la dirección del mensaje.</p>
+        </article>
+
+        <article class="scenario" id="llamada-falsa">
+          <span class="demo-label">Situación ficticia</span>
+          <h2>Una llamada de “soporte”</h2>
+          <p>La persona afirma que detectó un problema y pide instalar una aplicación para controlar tu teléfono o computador.</p>
+          <p><strong>Alertas:</strong> contacto inesperado, presión y solicitud de acceso remoto.</p>
+          <p><strong>Qué hacer:</strong> termina la llamada. Busca el canal de soporte oficial por tu cuenta si necesitas ayuda.</p>
+        </article>
+
+        <article class="scenario" id="pagina-falsa">
+          <span class="demo-label">Página de ejemplo</span>
+          <h2>Una página que imita a una institución</h2>
+          <p>El diseño tiene un logotipo conocido, pero la dirección contiene palabras extrañas y la página solicita datos bancarios para “validar” la cuenta.</p>
+          <p><strong>Alertas:</strong> dirección distinta a la oficial, errores o solicitudes que la institución no debería hacer.</p>
+          <p><strong>Qué hacer:</strong> cierra la página y escribe tú mismo la dirección oficial o abre la aplicación.</p>
+        </article>
+
+        <article class="scenario" id="premio-falso">
+          <span class="demo-label">Mensaje ficticio</span>
+          <h2>Un premio u oferta increíble</h2>
+          <div class="demo-message">
+            <p>“Ganaste un teléfono. Para recibirlo, paga el despacho en los próximos diez minutos”.</p>
+          </div>
+          <p><strong>Alertas:</strong> no participaste, el premio exige un pago y hay una cuenta regresiva.</p>
+          <p><strong>Qué hacer:</strong> no entregues datos ni dinero. Comprueba la promoción en los canales oficiales de la organización.</p>
+        </article>
+
+        <article class="scenario" id="transferencia-falsa">
+          <span class="demo-label">Situación ficticia</span>
+          <h2>Una transferencia “por error”</h2>
+          <p>Alguien dice haberte transferido por equivocación y pide que envíes el dinero a otra cuenta de inmediato.</p>
+          <p><strong>Alertas:</strong> presión, cuenta de destino diferente y petición de actuar fuera de los canales bancarios.</p>
+          <p><strong>Qué hacer:</strong> no envíes dinero por tu cuenta. Consulta con tu banco mediante sus canales oficiales.</p>
+        </article>
+
+        <article class="scenario" id="qr-sospechoso">
+          <span class="demo-label">Situación ficticia</span>
+          <h2>Un código QR en un lugar público</h2>
+          <p>El QR parece parte de un menú o medio de pago, pero podría estar cubierto por un adhesivo que lleva a otra dirección.</p>
+          <p><strong>Alertas:</strong> adhesivo sobrepuesto o dirección inesperada después de escanear.</p>
+          <p><strong>Qué hacer:</strong> revisa la dirección antes de abrirla y confirma el comercio, destinatario y monto antes de pagar.</p>
+        </article>
+
+        <article class="scenario" id="codigo-falso">
+          <span class="demo-label">Situación ficticia</span>
+          <h2>Alguien pide tu código de verificación</h2>
+          <div class="demo-message">
+            <p>“Dime el código que te llegó; lo necesito para confirmar que eres tú”.</p>
+          </div>
+          <p><strong>Alertas:</strong> una persona te pide una clave temporal que solo sirve para acceder a tu cuenta.</p>
+          <p><strong>Qué hacer:</strong> no compartas códigos, aunque el mensaje parezca venir de un conocido o soporte técnico.</p>
+        </article>
+
+        <article class="scenario" id="oferta-falsa">
+          <span class="demo-label">Situación ficticia</span>
+          <h2>Una oferta demasiado buena</h2>
+          <p>Una tienda desconocida ofrece un producto muy popular a un precio extraordinariamente bajo y solo acepta una transferencia.</p>
+          <p><strong>Alertas:</strong> precio poco creíble, vendedor sin referencias y pago difícil de revertir.</p>
+          <p><strong>Qué hacer:</strong> compara precios, busca datos verificables del comercio y utiliza medios de pago con protección.</p>
+        </article>
+      </div>
+
+    </main>
+  </div>
+
+  <footer class="site-footer">Isaac Cid - Ignacio Núñez - Francesca Vidal · CIBERSEGURIDAD BÁSICA</footer>
+</body>
+</html>
